@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tos-iopr"
+version = "0.1.0"
+description = "Minimal package scaffold for the Tos.iopr repository"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Octomal" }]
+license = { text = "Apache-2.0" }
+
+[tool.setuptools]
+packages = ["tos_iopr"]
